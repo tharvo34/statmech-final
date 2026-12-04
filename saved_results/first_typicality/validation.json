@@ -1,0 +1,75 @@
+{
+  "shell_checks": {
+    "N6_h0": {
+      "hamiltonian_hermiticity_max_error": 0.0,
+      "eigenvector_orthogonality_max_error": 1.9984014443252818e-15,
+      "eigenpair_max_absolute_residual": 5.829309196669625e-15,
+      "state_norm_max_error": 1.3322676295501878e-15,
+      "rho_trace_max_error": 1.1102230246251565e-15,
+      "rho_hermiticity_max_error": 0.0,
+      "rho_min_eigenvalue": 0.006017352924359883,
+      "min_sample_distance": 0.1731689991015664,
+      "max_sample_distance": 0.7812664931325431,
+      "purity_within_6_sem": true,
+      "hs_second_moment_within_6_sem": true,
+      "mean_distance_consistent_with_bound": true
+    },
+    "N6_h0.5": {
+      "hamiltonian_hermiticity_max_error": 0.0,
+      "eigenvector_orthogonality_max_error": 2.4424906541753444e-15,
+      "eigenpair_max_absolute_residual": 3.2751579226442118e-15,
+      "state_norm_max_error": 1.1102230246251565e-15,
+      "rho_trace_max_error": 7.771561172376096e-16,
+      "rho_hermiticity_max_error": 0.0,
+      "rho_min_eigenvalue": 0.000249570073664232,
+      "min_sample_distance": 0.13209368316211093,
+      "max_sample_distance": 0.8757958014433647,
+      "purity_within_6_sem": true,
+      "hs_second_moment_within_6_sem": true,
+      "mean_distance_consistent_with_bound": true
+    },
+    "N8_h0": {
+      "hamiltonian_hermiticity_max_error": 0.0,
+      "eigenvector_orthogonality_max_error": 3.1086244689504383e-15,
+      "eigenpair_max_absolute_residual": 6.8833827526759706e-15,
+      "state_norm_max_error": 1.5543122344752192e-15,
+      "rho_trace_max_error": 1.1102230246251565e-15,
+      "rho_hermiticity_max_error": 0.0,
+      "rho_min_eigenvalue": 1.115855155690819e-06,
+      "min_sample_distance": 0.08234784263026532,
+      "max_sample_distance": 0.4576460289766165,
+      "purity_within_6_sem": true,
+      "hs_second_moment_within_6_sem": true,
+      "mean_distance_consistent_with_bound": true
+    },
+    "N8_h0.5": {
+      "hamiltonian_hermiticity_max_error": 0.0,
+      "eigenvector_orthogonality_max_error": 2.886579864025407e-15,
+      "eigenpair_max_absolute_residual": 1.0949574580365606e-14,
+      "state_norm_max_error": 1.7763568394002505e-15,
+      "rho_trace_max_error": 1.1102230246251565e-15,
+      "rho_hermiticity_max_error": 0.0,
+      "rho_min_eigenvalue": 2.3475919447757477e-06,
+      "min_sample_distance": 0.07903214382751522,
+      "max_sample_distance": 0.4927104953601428,
+      "purity_within_6_sem": true,
+      "hs_second_moment_within_6_sem": true,
+      "mean_distance_consistent_with_bound": true
+    }
+  },
+  "full_space": {
+    "N": 6,
+    "sites": [
+      2,
+      3
+    ],
+    "samples": 4000,
+    "seed": 1098525217,
+    "purity_exact": 0.3076923076923077,
+    "purity_mean": 0.3078112608402435,
+    "purity_sem": 0.0003248612457269405,
+    "purity_z_score": 0.3661660154926346,
+    "purity_within_6_sem": true,
+    "distance_sample_mean_rho": 0.006235830647720283
+  }
+}

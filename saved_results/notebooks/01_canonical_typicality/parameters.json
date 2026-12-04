@@ -1,0 +1,48 @@
+{
+  "parameters": {
+    "seed": 21201,
+    "N": [
+      6,
+      8,
+      10,
+      12
+    ],
+    "h_values": [
+      0.0,
+      0.5
+    ],
+    "subsystem_sizes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "shell_centers": [
+      -7.5,
+      -5,
+      0
+    ],
+    "shell_half_widths": [
+      0.25,
+      0.5,
+      1,
+      2
+    ],
+    "symmetry": "all sectors",
+    "sampling": "complex Haar"
+  },
+  "python": "3.13.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "recorded_utc": "2026-12-02T08:10:26.620565+00:00",
+  "basis": "site 0 = leftmost bit; Z|0>=+|0>; Pauli operators",
+  "distance_convention": "D(rho,sigma) = ||rho-sigma||_1; unhalved trace norm; range [0,2]",
+  "source_sha256": {
+    "notebook_helpers.py": "21dfc6a65fc47093a1cb2ee79b300f23e1f3146f0317da6a64361982ce72cc75",
+    "models.py": "54d2a1060b067df6738507cc82aa453484d424c96c4e25ae3b564e79ea2d5d20",
+    "states.py": "79ac4c331de21ba79615e37676cfd5eac8372cf5ba050b537d4a3a491dfaaa17",
+    "ensembles.py": "ae3cb6ffdff5ab9dcf871cf9ce819cf4d7c5a5f7fc44c5de8c079ba384282fdd",
+    "diagnostics.py": "97166718d2d32fb2a69f74827fc884fb4e67409ba76efe46466872f17124ac9f"
+  },
+  "notebook_code_sha256": "b6bf195066d0fa7b8c9cccef3bfac8b3a4d1cfdc78d49e681175eba6fe3c6214"
+}

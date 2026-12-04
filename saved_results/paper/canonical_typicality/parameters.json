@@ -1,0 +1,28 @@
+{
+  "N": 14,
+  "J": 1,
+  "g": 1.05,
+  "fields": [
+    0,
+    0.5
+  ],
+  "sites": [
+    6,
+    7
+  ],
+  "center": 0,
+  "half_width": 0.5,
+  "symmetry": "all sectors",
+  "samples": 100000,
+  "seeds": [
+    2121400,
+    2121405
+  ],
+  "sampling_batch_size": 32,
+  "rng_algorithm": "PCG64",
+  "sampling_order": "per batch: real normals (d_R,batch), imaginary normals; normalize columns",
+  "C": 0.0017917519129555274,
+  "epsilon_scan": "epsilon=x-b for x>b; x from 0 to 2 in steps of 0.001",
+  "definition": "tail probability P(D>=x), not probability density",
+  "source_sha256": "c0b0124855e4e914a4ce5046db9ad14e53fedeb363872e3fa2b6b46a876cc6f0"
+}

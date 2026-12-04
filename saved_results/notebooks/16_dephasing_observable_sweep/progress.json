@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "completed_fields": [
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "preparations": 72,
+  "config_hash": "780e7466dd53c4c9b503cad4dc4863dc77d8c34b331bdf030f9424e4f12e3ba7",
+  "elapsed_seconds": 38.15421220799908
+}

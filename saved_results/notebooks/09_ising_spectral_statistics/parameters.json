@@ -1,0 +1,134 @@
+{
+  "parameters": {
+    "N": 12,
+    "J": 1.0,
+    "seed": 21209,
+    "cases": [
+      {
+        "g": 1.05,
+        "h": 0.0,
+        "label": "Integrable"
+      },
+      {
+        "g": 1.05,
+        "h": 0.005,
+        "label": "Weak longitudinal field"
+      },
+      {
+        "g": 1.05,
+        "h": 0.05,
+        "label": "Larger perturbation"
+      },
+      {
+        "g": 1.05,
+        "h": 0.5,
+        "label": "Mixed fields"
+      },
+      {
+        "g": 0.5,
+        "h": 0.5,
+        "label": "Smaller transverse field"
+      },
+      {
+        "g": 2.0,
+        "h": 0.5,
+        "label": "Larger transverse field"
+      }
+    ],
+    "boundary": "open",
+    "operator_convention": "Pauli",
+    "longitudinal_field": "h",
+    "main_sector": "R=+1; additionally F=+1 only at h=0",
+    "fraction": 0.5,
+    "smoothing": 0.25,
+    "zero_tolerance": 1e-10,
+    "sweep_sizes": [
+      10,
+      12
+    ],
+    "sweep_g": 1.05,
+    "sweep_fields": [
+      0,
+      0.001,
+      0.005,
+      0.02,
+      0.05,
+      0.2,
+      0.5,
+      1.2,
+      3.0
+    ],
+    "window_fractions": [
+      0.2,
+      0.5,
+      0.7
+    ],
+    "smoothing_bandwidths": [
+      0.15,
+      0.25,
+      0.4
+    ],
+    "control_repetitions": 12,
+    "control_matrix_size": 256,
+    "CDF_distances": "descriptive; no independent-level p-values",
+    "extension_N": 14,
+    "extension_cases": [
+      {
+        "g": 1.05,
+        "h": 0.0,
+        "label": "Integrable"
+      },
+      {
+        "g": 1.05,
+        "h": 0.005,
+        "label": "Weak longitudinal field"
+      },
+      {
+        "g": 1.05,
+        "h": 0.05,
+        "label": "Larger perturbation"
+      },
+      {
+        "g": 1.05,
+        "h": 0.5,
+        "label": "Mixed fields"
+      },
+      {
+        "g": 0.5,
+        "h": 0.5,
+        "label": "Smaller transverse field"
+      },
+      {
+        "g": 2.0,
+        "h": 0.5,
+        "label": "Larger transverse field"
+      }
+    ],
+    "extension_smoothing_bandwidths": [
+      0.15,
+      0.25,
+      0.4
+    ],
+    "extension_diagonalization_seconds": [
+      10.869843416963704,
+      89.2575515829958,
+      91.98261041700607,
+      85.77256783301709,
+      85.94271983299404,
+      86.57954895799048
+    ]
+  },
+  "python": "3.13.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "recorded_utc": "2026-12-01T12:15:23.268699+00:00",
+  "basis": "site 0 = leftmost bit; Z|0>=+|0>; Pauli operators",
+  "source_sha256": {
+    "notebook_helpers.py": "05453aec5009d7be9beaba424aa29f2cb18c3639b83f88b79cac95d243f1970f",
+    "models.py": "1ba782318b39cc34f19a9c34b2f553d14213b79510c29028869d5019f27cc46b",
+    "states.py": "79ac4c331de21ba79615e37676cfd5eac8372cf5ba050b537d4a3a491dfaaa17",
+    "ensembles.py": "ae3cb6ffdff5ab9dcf871cf9ce819cf4d7c5a5f7fc44c5de8c079ba384282fdd",
+    "diagnostics.py": "50bf45e697bc189b7120ec9eb5f768817d9de437b5b9300b7e5f554a629286c7"
+  },
+  "notebook_code_sha256": "776e8b2519d012a90e3962abe3876b72e3a6430b9a03a12282dda5d9f6b9d816"
+}

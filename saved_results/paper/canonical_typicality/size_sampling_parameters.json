@@ -1,0 +1,70 @@
+{
+  "N": [
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "J": 1,
+  "g": 1.05,
+  "fields": [
+    0,
+    0.5
+  ],
+  "system": "two central spins",
+  "energy_window": [
+    -0.5,
+    0.5
+  ],
+  "symmetry": "all sectors",
+  "samples_per_case": 100000,
+  "total_samples": 1000000,
+  "sampling_batch_size": 32,
+  "rng_algorithm": "PCG64",
+  "new_case_seeds": [
+    {
+      "N": 6,
+      "h": 0.0,
+      "seed": 3130600
+    },
+    {
+      "N": 6,
+      "h": 0.5,
+      "seed": 3130605
+    },
+    {
+      "N": 8,
+      "h": 0.0,
+      "seed": 3130800
+    },
+    {
+      "N": 8,
+      "h": 0.5,
+      "seed": 3130805
+    },
+    {
+      "N": 10,
+      "h": 0.0,
+      "seed": 3131000
+    },
+    {
+      "N": 10,
+      "h": 0.5,
+      "seed": 3131005
+    },
+    {
+      "N": 12,
+      "h": 0.0,
+      "seed": 3131200
+    },
+    {
+      "N": 12,
+      "h": 0.5,
+      "seed": 3131205
+    }
+  ],
+  "sampling_order": "per batch: real normals (d_R,batch), imaginary normals; normalize columns",
+  "N14": "Existing 100,000-sample runs reused; see parameters.json",
+  "source_sha256": "519fa0f0a4fdb86e548d931f61ea99f765f44a4c479c0580ffbe93e2890e31e5"
+}

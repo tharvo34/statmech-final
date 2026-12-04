@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "verified_utc": "2026-12-03T00:26:26.303932+00:00",
+  "total_bytes": 5228037504,
+  "maximum_residual": 1.328960687027099e-12,
+  "checks": [
+    {
+      "h": 1.5,
+      "file": "results/spectra/v1_N14_J1_g1.05_h1.5_R1_FNone.npz",
+      "loader_readback": "passed",
+      "energy_shape": [
+        8256
+      ],
+      "eigenvector_shape": [
+        16384,
+        8256
+      ],
+      "shell_count": 419,
+      "minimum_absolute_energy": 9.00340879753131e-05
+    },
+    {
+      "h": 2.0,
+      "file": "results/spectra/v1_N14_J1_g1.05_h2_R1_FNone.npz",
+      "loader_readback": "passed",
+      "energy_shape": [
+        8256
+      ],
+      "eigenvector_shape": [
+        16384,
+        8256
+      ],
+      "shell_count": 353,
+      "minimum_absolute_energy": 0.0019748653465412433
+    },
+    {
+      "h": 3.0,
+      "file": "results/spectra/v1_N14_J1_g1.05_h3_R1_FNone.npz",
+      "loader_readback": "passed",
+      "energy_shape": [
+        8256
+      ],
+      "eigenvector_shape": [
+        16384,
+        8256
+      ],
+      "shell_count": 146,
+      "minimum_absolute_energy": 0.005188558282881098
+    },
+    {
+      "h": 5.0,
+      "file": "results/spectra/v1_N14_J1_g1.05_h5_R1_FNone.npz",
+      "loader_readback": "passed",
+      "energy_shape": [
+        8256
+      ],
+      "eigenvector_shape": [
+        16384,
+        8256
+      ],
+      "shell_count": 5,
+      "minimum_absolute_energy": 0.21313750336587084
+    },
+    {
+      "h": 10.0,
+      "file": "results/spectra/v1_N14_J1_g1.05_h10_R1_FNone.npz",
+      "loader_readback": "passed",
+      "energy_shape": [
+        8256
+      ],
+      "eigenvector_shape": [
+        16384,
+        8256
+      ],
+      "shell_count": 0,
+      "minimum_absolute_energy": 0.9303336195841122
+    }
+  ]
+}

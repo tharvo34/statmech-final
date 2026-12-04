@@ -1,0 +1,86 @@
+% Report excerpt. Requires \usepackage{amsmath,graphicx}.
+% Figure paths assume compilation from the project root.
+% Add spectral_statistics_references.bib to your bibliography for Atas2013.
+
+We analyze the middle 50\% of the sorted eigenvalues within each selected
+symmetry sector. For nonzero $h$, we use the reflection-even sector
+($R=+1$); at $h=0$, we additionally select spin-flip-even states ($F=+1$).
+To account for variation in the density of levels, we normalize each raw
+energy gap by the average of its 100 neighboring gaps: 50 before it and
+50 after it, excluding the gap itself. With $\delta_i=E_{i+1}-E_i$, define
+\begin{equation}
+    \overline\delta_i
+    =\frac{1}{100}\sum_{k=1}^{50}(\delta_{i-k}+\delta_{i+k}),
+    \qquad u_i=\frac{\delta_i}{\overline\delta_i}.
+\end{equation}
+The neighboring gaps are drawn from the full selected symmetry-sector
+spectrum, so every analyzed gap has the same number of neighbors even
+near the edges of the retained middle-half window. Finally, we set
+\begin{equation}
+    s_i=\frac{u_i}{\langle u\rangle},
+\end{equation}
+where the average is over the analyzed gaps. The resulting spacings have
+mean one. This procedure uses neighboring energy differences directly;
+no Gaussian smoothing is performed.
+
+Figure~\ref{fig:spacing_four_fields} compares the unfolded spacing
+histograms at $h=0.001$, $0.01$, $0.1$, and $1$ for $N=14$, $J=1$, and $g=1.05$.
+The overlaid curves are the Poisson prediction $P(s)=e^{-s}$ and the
+GOE Wigner surmise $P(s)=(\pi/2)s\exp(-\pi s^2/4)$; neither curve has
+fitted parameters. The $h=0.001$ histogram is approximately Poisson-like.
+The $h=0.01$ case lies in the crossover between the
+two reference distributions, while the $h=0.1$ and $h=1$ histograms
+closely resemble the Wigner curve, with a suppression of very small gaps.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{figures/notebooks/09_ising_spectral_statistics/spacing_four_fields.pdf}
+    \caption{Unfolded level-spacing distributions for $N=14$, $J=1$,
+    $g=1.05$, and $h=0.001$, $0.01$, $0.1$, and $1$, using the middle 50\% of
+    the reflection-even spectrum. Each gap is divided by the average of
+    50 neighboring gaps on each side, excluding itself, followed by
+    normalization to mean one. The dashed orange curve is the Poisson
+    distribution and the solid black curve is the GOE Wigner surmise.
+    Histograms are normalized using all sampled spacings, including
+    spacings beyond the displayed range.}
+    \label{fig:spacing_four_fields}
+\end{figure}
+
+To summarize this crossover across all sampled values of $h$, we use
+the mean adjacent-gap ratio. From the raw, unscaled gaps
+$\delta_n=E_{n+1}-E_n$ in the same central spectral window, we define
+\begin{equation}
+    r_n=\frac{\min(\delta_n,\delta_{n+1})}
+                 {\max(\delta_n,\delta_{n+1})}.
+\end{equation}
+This statistic requires no unfolding. The reference means are
+$r_P=2\ln2-1\simeq0.386294$ for Poisson statistics and
+$r_G\simeq0.5307$ for large GOE matrices~\cite{Atas2013}.
+We also express the measured mean on the scale
+\begin{equation}
+    \eta=\frac{\langle r\rangle-r_P}{r_G-r_P},
+\end{equation}
+so that $\eta=0$ corresponds to the Poisson reference and $\eta=1$
+to the GOE reference. Finite-system values can lie outside this interval;
+matching the mean does not by itself establish agreement of the full
+spacing distribution. Figure~\ref{fig:gap_ratio_crossover} shows the
+mean rising toward the GOE reference as $h$ increases through the
+weak-field regime, remaining near that reference for the sampled values
+from $h=0.05$ to $1$.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{figures/notebooks/09_ising_spectral_statistics/mean_gap_ratio_vs_h.pdf}
+    \caption{Mean adjacent-gap ratio versus longitudinal field for
+    $N=14$, $J=1$, and $g=1.05$. The left axis shows $\langle r\rangle$;
+    the right axis shows $\eta$, with Poisson and GOE reference values
+    zero and one. Each point uses the middle 50\% of the $R=+1$
+    spectrum, additionally restricted to $F=+1$ at $h=0$.
+    The sampled field values are displayed at equal horizontal spacing;
+    lines connect the points as a guide to the eye.}
+    \label{fig:gap_ratio_crossover}
+\end{figure}
+
+Later, in Section~\ref{sec:integrable_to_nonintegrable}, we investigate
+how this spectral crossover relates to relaxation following quenches
+from eigenstates at $h=0$ to the various nonzero values of $h$.

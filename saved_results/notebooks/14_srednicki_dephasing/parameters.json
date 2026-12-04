@@ -1,0 +1,52 @@
+{
+  "parameters": {
+    "N": 12,
+    "g": 1.05,
+    "seed": 2122026,
+    "site": 5,
+    "fields": [
+      0.0,
+      0.5
+    ],
+    "phase_shell_half_width": 0.5,
+    "phase_realizations": 32,
+    "width_sweep": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "units": "J=hbar=1",
+    "reflection": 1,
+    "spin_flip_at_zero": 1,
+    "preparation": "largest eigenvector of projected X_i",
+    "phase_time_range": [
+      0,
+      100,
+      0.1
+    ],
+    "late_time_range": [
+      200,
+      400,
+      0.2
+    ],
+    "width_scaled_time_range": [
+      0,
+      120
+    ],
+    "spectrum_cache_version": "v1"
+  },
+  "python": "3.13.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "recorded_utc": "2026-12-02T20:56:59.325187+00:00",
+  "basis": "site 0 = leftmost bit; Z|0>=+|0>; Pauli operators",
+  "distance_convention": "D(rho,sigma) = ||rho-sigma||_1; unhalved trace norm; range [0,2]",
+  "source_sha256": {
+    "notebook_helpers.py": "646e2cc8421abfc60ca15d3cc643647d8189df586172b301f790e531241824b1",
+    "models.py": "54d2a1060b067df6738507cc82aa453484d424c96c4e25ae3b564e79ea2d5d20",
+    "states.py": "79ac4c331de21ba79615e37676cfd5eac8372cf5ba050b537d4a3a491dfaaa17",
+    "ensembles.py": "ae3cb6ffdff5ab9dcf871cf9ce819cf4d7c5a5f7fc44c5de8c079ba384282fdd",
+    "diagnostics.py": "97166718d2d32fb2a69f74827fc884fb4e67409ba76efe46466872f17124ac9f"
+  },
+  "notebook_code_sha256": "0bb0009643ffc79af950b89282916ec86c92b3c520d4cbcfdb057667e0a129ca"
+}

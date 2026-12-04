@@ -1,0 +1,27 @@
+# Python and local environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.mplconfig/
+.pytest_cache/
+.DS_Store
+
+# Local credentials and editor settings
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Regenerable simulation data and scratch files
+/results/
+/tmp/
+*.npz
+*.npy
+*.log
+*.lock
+
+# Generated figures (selected previews are already tracked)
+/figures/

@@ -1,0 +1,92 @@
+{
+  "parameters": {
+    "N": 12,
+    "J": 1.0,
+    "g": 1.05,
+    "sites": [
+      5,
+      6
+    ],
+    "fields": [
+      0.0,
+      0.001,
+      0.002,
+      0.003,
+      0.005,
+      0.01,
+      0.02,
+      0.03,
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      1.0
+    ],
+    "initial_shell": [
+      -0.5,
+      0.5
+    ],
+    "initial_sector": "R=+1,F=+1",
+    "final_sector": "R=+1; also F=+1 only at h=0",
+    "selection": "four lowest and four highest initial central-X expectations",
+    "initial_states": 8,
+    "early_times": [
+      0,
+      400,
+      1601
+    ],
+    "late_times": [
+      800,
+      1000,
+      801
+    ],
+    "observable_names": [
+      "X_center",
+      "Z_center",
+      "ZZ_center"
+    ],
+    "primary_observable": "X_center",
+    "reference_half_width": 0.5,
+    "relaxation_window": 20,
+    "relaxation_tolerance": 0.05,
+    "minimum_remaining_time": 40,
+    "initial_RMS_requirement": "greater than twice tolerance",
+    "spectral_fraction": 0.5,
+    "unfolding_width": "0.25 * std(full sector energies)",
+    "sensitivity_windows": [
+      10,
+      20,
+      40
+    ],
+    "sensitivity_tolerances": [
+      0.025,
+      0.05,
+      0.1
+    ],
+    "microcanonical_width_checks": [
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "quantum_uncertainty": "sqrt(<O^2>-<O>^2), not temporal fluctuations",
+    "source_paper": "https://arxiv.org/abs/0708.1324"
+  },
+  "python": "3.13.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "recorded_utc": "2026-12-02T09:08:58.852299+00:00",
+  "basis": "site 0 = leftmost bit; Z|0>=+|0>; Pauli operators",
+  "distance_convention": "D(rho,sigma) = ||rho-sigma||_1; unhalved trace norm; range [0,2]",
+  "source_sha256": {
+    "notebook_helpers.py": "646e2cc8421abfc60ca15d3cc643647d8189df586172b301f790e531241824b1",
+    "models.py": "54d2a1060b067df6738507cc82aa453484d424c96c4e25ae3b564e79ea2d5d20",
+    "states.py": "79ac4c331de21ba79615e37676cfd5eac8372cf5ba050b537d4a3a491dfaaa17",
+    "ensembles.py": "ae3cb6ffdff5ab9dcf871cf9ce819cf4d7c5a5f7fc44c5de8c079ba384282fdd",
+    "diagnostics.py": "97166718d2d32fb2a69f74827fc884fb4e67409ba76efe46466872f17124ac9f"
+  },
+  "notebook_code_sha256": "57f12e0ae17a04ff9c96a31168d09fa02f6e96cd193ccc8157463421a7953937",
+  "figure_update": "Added relaxation_time_vs_h from existing simulation CSV; no simulation values changed.",
+  "long_time_followup": "h=0.1 extended to 10000; exact finite-time averages through 1e6; see long_time_parameters.json."
+}

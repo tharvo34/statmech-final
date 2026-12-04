@@ -1,0 +1,71 @@
+{
+  "parameters": {
+    "N": 12,
+    "J": 1.0,
+    "g": 1.05,
+    "sites": [
+      5,
+      6
+    ],
+    "observables": [
+      "X_center",
+      "Z_center",
+      "ZZ_center"
+    ],
+    "eth_fields": [
+      0,
+      0.5
+    ],
+    "eth_shell": [
+      -0.5,
+      0.5
+    ],
+    "eth_symmetry": "all sectors",
+    "product_states": [
+      "111111000000",
+      "001100110011"
+    ],
+    "product_reference": "sector weights and conditional mean energies preserved",
+    "initial_quench_shell": [
+      -0.5,
+      0.5
+    ],
+    "initial_sector": "reflection +1, spin flip +1",
+    "initial_selection": "12 equally spaced shell ranks",
+    "final_fields": [
+      0.0,
+      0.005,
+      0.05,
+      0.2,
+      0.5,
+      1.0
+    ],
+    "quench_reference": "reflection +1; additionally spin flip +1 at h=0",
+    "early_times": [
+      0,
+      200,
+      801
+    ],
+    "late_times": [
+      600,
+      800,
+      401
+    ],
+    "settling_tolerance": 0.05,
+    "settling_minimum_remaining_time": 20
+  },
+  "python": "3.13.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "recorded_utc": "2026-12-02T08:53:26.692854+00:00",
+  "basis": "site 0 = leftmost bit; Z|0>=+|0>; Pauli operators",
+  "distance_convention": "D(rho,sigma) = ||rho-sigma||_1; unhalved trace norm; range [0,2]",
+  "source_sha256": {
+    "notebook_helpers.py": "21dfc6a65fc47093a1cb2ee79b300f23e1f3146f0317da6a64361982ce72cc75",
+    "models.py": "54d2a1060b067df6738507cc82aa453484d424c96c4e25ae3b564e79ea2d5d20",
+    "states.py": "79ac4c331de21ba79615e37676cfd5eac8372cf5ba050b537d4a3a491dfaaa17",
+    "ensembles.py": "ae3cb6ffdff5ab9dcf871cf9ce819cf4d7c5a5f7fc44c5de8c079ba384282fdd",
+    "diagnostics.py": "97166718d2d32fb2a69f74827fc884fb4e67409ba76efe46466872f17124ac9f"
+  },
+  "notebook_code_sha256": "c37661be23da5e3b800e68680f26645d282dbde0ad64d7b5335149594180e7c4"
+}

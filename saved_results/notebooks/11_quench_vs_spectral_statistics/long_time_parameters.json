@@ -1,0 +1,40 @@
+{
+  "h": 0.1,
+  "N": 12,
+  "J": 1,
+  "g": 1.05,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "times": [
+    0,
+    10000,
+    20001
+  ],
+  "dt": 0.5,
+  "reference": "existing per-state references unchanged",
+  "grid_check_interval": [
+    9000,
+    10000
+  ],
+  "grid_check_dt": 0.25,
+  "exact_time_average_endpoints": [
+    0.0,
+    100.0,
+    400.0,
+    1000.0,
+    3000.0,
+    10000.0,
+    30000.0,
+    100000.0,
+    1000000.0
+  ],
+  "exact_DE_MC_bias_rms": 0.05109607875283501
+}

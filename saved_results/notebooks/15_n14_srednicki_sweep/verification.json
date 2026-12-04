@@ -1,0 +1,62 @@
+[
+  {
+    "h": 0.0,
+    "full_space_observable_error": 2.7755575615628914e-15,
+    "random_phase_observable_error": 6.938893903907228e-16,
+    "quantum_second_moment_error": 3.4416913763379853e-15,
+    "quantum_variance_error": 6.661338147750939e-15,
+    "random_quantum_second_moment_error": 4.440892098500626e-16,
+    "norm_error": 8.881784197001252e-16,
+    "energy_error": 1.8041124150158794e-16,
+    "cache_energy_error": 2.4158453015843406e-13,
+    "shell_sample_orthogonality_error": 1.0325074129013956e-14,
+    "phase_probability_error": 1.1102230246251565e-16,
+    "time_grid_matching_error": 0.0,
+    "late_rms_grid_difference": 3.2804410625281166e-06
+  },
+  {
+    "h": 0.001,
+    "full_space_observable_error": 4.440892098500626e-15,
+    "random_phase_observable_error": 1.1102230246251565e-16,
+    "quantum_second_moment_error": 7.105427357601002e-15,
+    "quantum_variance_error": 3.7192471324942744e-15,
+    "random_quantum_second_moment_error": 2.1094237467877974e-15,
+    "norm_error": 1.5543122344752192e-15,
+    "energy_error": 1.0547118733938987e-15,
+    "cache_energy_error": 6.448175327022909e-13,
+    "shell_sample_orthogonality_error": 6.8833827526759706e-15,
+    "phase_probability_error": 6.938893903907228e-17,
+    "time_grid_matching_error": 0.0,
+    "late_rms_grid_difference": 2.28066854880693e-06
+  },
+  {
+    "h": 0.002,
+    "full_space_observable_error": 2.4424906541753444e-15,
+    "random_phase_observable_error": 6.661338147750939e-16,
+    "quantum_second_moment_error": 4.551914400963142e-15,
+    "quantum_variance_error": 3.7192471324942744e-15,
+    "random_quantum_second_moment_error": 1.1102230246251565e-16,
+    "norm_error": 9.992007221626409e-16,
+    "energy_error": 3.7470027081099033e-16,
+    "cache_energy_error": 3.9612757518625585e-13,
+    "shell_sample_orthogonality_error": 1.021405182655144e-14,
+    "phase_probability_error": 8.326672684688674e-17,
+    "time_grid_matching_error": 0.0,
+    "late_rms_grid_difference": 2.8251641906451574e-07
+  },
+  {
+    "h": 0.003,
+    "full_space_observable_error": 8.548717289613705e-15,
+    "random_phase_observable_error": 2.7755575615628914e-17,
+    "quantum_second_moment_error": 5.995204332975845e-15,
+    "quantum_variance_error": 6.106226635438361e-15,
+    "random_quantum_second_moment_error": 6.661338147750939e-16,
+    "norm_error": 8.881784197001252e-16,
+    "energy_error": 5.967448757360216e-16,
+    "cache_energy_error": 1.000088900582341e-12,
+    "shell_sample_orthogonality_error": 5.329070518200751e-15,
+    "phase_probability_error": 5.551115123125783e-17,
+    "time_grid_matching_error": 0.0,
+    "late_rms_grid_difference": 4.252049791722556e-06
+  }
+]

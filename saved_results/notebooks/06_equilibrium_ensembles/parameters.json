@@ -1,0 +1,42 @@
+{
+  "parameters": {
+    "seed": 21206,
+    "sizes": [
+      6,
+      8,
+      10,
+      12
+    ],
+    "h_value": 0.5,
+    "energy_densities": [
+      0,
+      -0.5
+    ],
+    "half_width": 0.5,
+    "all_sectors": true,
+    "boundary_N": 10,
+    "boundary_beta": 0.5,
+    "boundary_strengths": [
+      0,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ]
+  },
+  "python": "3.13.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "recorded_utc": "2026-12-02T08:10:53.536163+00:00",
+  "basis": "site 0 = leftmost bit; Z|0>=+|0>; Pauli operators",
+  "distance_convention": "D(rho,sigma) = ||rho-sigma||_1; unhalved trace norm; range [0,2]",
+  "source_sha256": {
+    "notebook_helpers.py": "21dfc6a65fc47093a1cb2ee79b300f23e1f3146f0317da6a64361982ce72cc75",
+    "models.py": "54d2a1060b067df6738507cc82aa453484d424c96c4e25ae3b564e79ea2d5d20",
+    "states.py": "79ac4c331de21ba79615e37676cfd5eac8372cf5ba050b537d4a3a491dfaaa17",
+    "ensembles.py": "ae3cb6ffdff5ab9dcf871cf9ce819cf4d7c5a5f7fc44c5de8c079ba384282fdd",
+    "diagnostics.py": "97166718d2d32fb2a69f74827fc884fb4e67409ba76efe46466872f17124ac9f"
+  },
+  "notebook_code_sha256": "60353b0f2e0543ec234aa99acc22439279664df1b07da4925d2eb8e23b0a15a0"
+}

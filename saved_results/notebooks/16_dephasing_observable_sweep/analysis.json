@@ -1,0 +1,17 @@
+{
+  "preparations": 72,
+  "observable_field_groups": 24,
+  "scaled_crossing_min": 0.8715442456939549,
+  "scaled_crossing_median": 1.0589451777486172,
+  "scaled_crossing_max": 1.687501052664866,
+  "raw_crossing_min": 1.3735545843611818,
+  "raw_crossing_median": 4.112686840526709,
+  "raw_crossing_max": 9.925939265963592,
+  "width_exponent_min": 0.5424901444777893,
+  "width_exponent_median": 0.8348843564507907,
+  "width_exponent_max": 1.1109314961675631,
+  "groups_with_reduced_log_spread": 24,
+  "median_scaled_to_raw_log_spread": 0.20450863119337256,
+  "min_initial_excess": 0.34804730309535614,
+  "note": "Descriptive comparisons, not independent random samples. Exponents use only three widths. First crossing is not settling or equilibration time."
+}

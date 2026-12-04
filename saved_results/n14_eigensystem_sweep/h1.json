@@ -1,0 +1,14 @@
+{
+  "h": 1.0,
+  "file": "results/spectra/v1_N14_J1_g1.05_h1_R1_FNone.npz",
+  "levels": 8256,
+  "shell_count": 505,
+  "reused": false,
+  "diagonalization_seconds": 99.4407839999767,
+  "elapsed_seconds": 134.079922334,
+  "bytes": 1037517924,
+  "energy_error": 8.65085780787922e-13,
+  "norm_error": 1.8540724511240114e-14,
+  "residual_error": 2.6778861416945315e-13,
+  "sampled_orthogonality_error": 5.329070518200751e-15
+}

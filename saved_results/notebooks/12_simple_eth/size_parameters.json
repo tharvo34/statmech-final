@@ -1,0 +1,17 @@
+{
+  "sizes": [
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "h": 0.5,
+  "J": 1.0,
+  "g": 1.05,
+  "shell_center": 0.0,
+  "shell_half_width": 0.5,
+  "sector": "R=+1",
+  "sites": "central adjacent pair for each even N",
+  "elapsed_seconds": 0.3667025830363855
+}

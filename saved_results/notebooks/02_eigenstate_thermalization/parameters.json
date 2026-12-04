@@ -1,0 +1,33 @@
+{
+  "parameters": {
+    "seed": 21202,
+    "sizes": [
+      6,
+      8,
+      10,
+      12
+    ],
+    "h_values": [
+      0.0,
+      0.5
+    ],
+    "subsystem": "two central spins",
+    "shell_half_width": 0.5,
+    "local_reference": "leave-one-out, half-width .5",
+    "symmetry": "all sectors"
+  },
+  "python": "3.13.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "recorded_utc": "2026-12-02T08:10:31.130278+00:00",
+  "basis": "site 0 = leftmost bit; Z|0>=+|0>; Pauli operators",
+  "distance_convention": "D(rho,sigma) = ||rho-sigma||_1; unhalved trace norm; range [0,2]",
+  "source_sha256": {
+    "notebook_helpers.py": "21dfc6a65fc47093a1cb2ee79b300f23e1f3146f0317da6a64361982ce72cc75",
+    "models.py": "54d2a1060b067df6738507cc82aa453484d424c96c4e25ae3b564e79ea2d5d20",
+    "states.py": "79ac4c331de21ba79615e37676cfd5eac8372cf5ba050b537d4a3a491dfaaa17",
+    "ensembles.py": "ae3cb6ffdff5ab9dcf871cf9ce819cf4d7c5a5f7fc44c5de8c079ba384282fdd",
+    "diagnostics.py": "97166718d2d32fb2a69f74827fc884fb4e67409ba76efe46466872f17124ac9f"
+  },
+  "notebook_code_sha256": "b8db1177eb7782357a5998e9d8e3a8a1aa1b82029c11ed10a0a46499f0ea376e"
+}

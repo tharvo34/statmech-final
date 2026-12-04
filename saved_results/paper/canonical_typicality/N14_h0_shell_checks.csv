@@ -1,0 +1,5 @@
+h,reflection,flip,d_R,residual,orthogonality_error,method
+0.0,-1,-1,306,3.8102210470554144e-14,2.6645352591003757e-15,interval eigensolver (complete block shell)
+0.0,-1,1,292,4.327217245817121e-14,2.220446049250313e-15,interval eigensolver (complete block shell)
+0.0,1,-1,306,3.8417190469462885e-14,1.9984014443252818e-15,interval eigensolver (complete block shell)
+0.0,1,1,296,4.0023514459563695e-14,4.580066051967394e-15,cached full-sector spectrum

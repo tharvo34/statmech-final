@@ -1,0 +1,41 @@
+{
+  "created_utc": "2026-12-02T08:10:28.390547+00:00",
+  "parameters": {
+    "sizes": [
+      6,
+      8
+    ],
+    "h_values": [
+      0.0,
+      0.5
+    ],
+    "subsystem_size": 2,
+    "J": 1.0,
+    "g": 1.05,
+    "center": 0.0,
+    "half_width": 0.5,
+    "samples": 1000,
+    "seed": 2122026,
+    "output": "results/first_typicality",
+    "figures": "figures/first_typicality"
+  },
+  "python": "3.13.3",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "rng": "NumPy default_rng (PCG64); per-case seeds from SeedSequence.spawn",
+  "source_sha256": {
+    "models.py": "54d2a1060b067df6738507cc82aa453484d424c96c4e25ae3b564e79ea2d5d20",
+    "states.py": "79ac4c331de21ba79615e37676cfd5eac8372cf5ba050b537d4a3a491dfaaa17",
+    "ensembles.py": "ae3cb6ffdff5ab9dcf871cf9ce819cf4d7c5a5f7fc44c5de8c079ba384282fdd",
+    "diagnostics.py": "97166718d2d32fb2a69f74827fc884fb4e67409ba76efe46466872f17124ac9f",
+    "experiments/canonical_typicality.py": "7d5ce0af1b05c73f605140e50d9471f98b42bcfbaaa31c907afc01b9ca606b60",
+    "tests/test_foundations.py": "641dd1c8319f1e497b9a7d37dc5fdcd2f7c03967bef5d7a103960cea0b88dea2"
+  },
+  "basis": "site 0 is leftmost/MSB; Z|0>=+|0>; Pauli operators",
+  "symmetry": "All symmetry sectors included; no level statistics computed",
+  "sampling": "Independent complex Haar states in the full selected energy shell",
+  "distance_convention": "D(rho,sigma) = ||rho-sigma||_1; unhalved trace norm; range [0,2]",
+  "shell_convention": "Fixed absolute center and half-width, inclusive endpoints with roundoff tolerance"
+}

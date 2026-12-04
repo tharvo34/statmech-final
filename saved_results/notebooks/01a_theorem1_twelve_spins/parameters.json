@@ -1,0 +1,37 @@
+{
+  "parameters": {
+    "N": 12,
+    "J": 1.0,
+    "g": 1.05,
+    "h": 0.5,
+    "sites": [
+      5,
+      6
+    ],
+    "center": 0.0,
+    "half_width": 0.5,
+    "samples": 1000,
+    "seed": 2121201,
+    "symmetry": "all sectors",
+    "epsilon_rule": "d_R**(-1/3)",
+    "theorem": "Popescu-Short-Winter Theorem 1 only",
+    "energy_table_fields": [
+      0.0,
+      0.5
+    ]
+  },
+  "python": "3.13.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "recorded_utc": "2026-12-02T09:08:43.751581+00:00",
+  "basis": "site 0 = leftmost bit; Z|0>=+|0>; Pauli operators",
+  "distance_convention": "D(rho,sigma) = ||rho-sigma||_1; unhalved trace norm; range [0,2]",
+  "source_sha256": {
+    "notebook_helpers.py": "646e2cc8421abfc60ca15d3cc643647d8189df586172b301f790e531241824b1",
+    "models.py": "54d2a1060b067df6738507cc82aa453484d424c96c4e25ae3b564e79ea2d5d20",
+    "states.py": "79ac4c331de21ba79615e37676cfd5eac8372cf5ba050b537d4a3a491dfaaa17",
+    "ensembles.py": "ae3cb6ffdff5ab9dcf871cf9ce819cf4d7c5a5f7fc44c5de8c079ba384282fdd",
+    "diagnostics.py": "97166718d2d32fb2a69f74827fc884fb4e67409ba76efe46466872f17124ac9f"
+  },
+  "notebook_code_sha256": "24d86baa76ce8ac17d73a0b619b0887c6a6064761c20cbd0e62ae39385041f3e"
+}
